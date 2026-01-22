@@ -155,3 +155,6 @@ This project demonstrates:
 9. **Error Handling**: Anticipating and managing failure cases at multiple levels
 10. **Documentation**: Writing technical documentation for code review and handoff
 
+**Live Demo:** https://loopystack19.github.io/github-activity-dashboard/
+
+
